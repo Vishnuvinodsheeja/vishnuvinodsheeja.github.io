@@ -546,9 +546,31 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
   </div>
 </section>
 
+<!-- ORBIT / CONTRIBUTIONS -->
+<div class="orbit-wrap" id="orbitSec">
+  <div style="max-width:1100px;margin:0 auto">
+    <p class="section-tag" style="margin-bottom:16px">05 / Industry Work</p>
+    <h2 class="section-title" style="margin-bottom:0" id="orbitTitle">Asirvad Microfinance<br><span style="color:var(--cyan)">Contributions</span></h2>
+  </div>
+  <div class="orbit-scene" id="orbitScene">
+    <div class="orbit-ring ring-1"></div>
+    <div class="orbit-ring ring-2"></div>
+    <div class="orbit-hub">
+      <div class="orbit-hub-name">ASIRVAD</div>
+      <div class="orbit-hub-sub">Microfinance</div>
+    </div>
+    <div class="o-item" id="oi1">MIS Dashboards</div>
+    <div class="o-item" id="oi2">SOP Development</div>
+    <div class="o-item" id="oi3">Liquidity Tracking</div>
+    <div class="o-item" id="oi4">Stakeholder Mgmt</div>
+    <div class="o-item" id="oi5">Regional Metrics</div>
+    <div class="o-item" id="oi6">MoM Stability</div>
+  </div>
+</div>
+
 <!-- EDUCATION -->
 <section class="section" id="education" style="background:var(--surface)">
-  <p class="section-tag">05 / Education</p>
+  <p class="section-tag">06 / Education</p>
   <h2 class="section-title">Academic Path</h2>
   <div class="edu-grid" id="eduGrid">
     <div class="edu-card">
@@ -566,7 +588,7 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
 
 <!-- AWARDS -->
 <section class="section" id="awards">
-  <p class="section-tag">06 / Recognition</p>
+  <p class="section-tag">07 / Recognition</p>
   <h2 class="section-title">Achievements</h2>
   <div class="awards-grid" id="awardsGrid">
     <div class="award-card tilt-card"><span class="aw-icon">🏅</span><div class="aw-title">Central Sector Scholarship</div><div class="aw-sub">Government of India — Merit-based national scholarship awarded to top-performing students.</div></div>
@@ -578,7 +600,7 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
 <!-- CONTACT -->
 <section class="contact-wrap" id="contact">
   <div class="contact-inner">
-    <p class="section-tag" style="margin-bottom:24px">07 / Contact</p>
+    <p class="section-tag" style="margin-bottom:24px">08 / Contact</p>
     <h2 class="contact-heading" id="ctitle">Let's<em>Work Together.</em></h2>
     <p class="contact-sub" id="csub">Open to biostatistics, clinical data operations, and applied analytics roles.</p>
     <div class="contact-links" id="clinks">
@@ -980,6 +1002,37 @@ onVis('#ctitle',()=>{
   anime({targets:'#csub',opacity:[0,1],duration:800,delay:200,easing:'easeOutQuad'});
   anime({targets:'#clinks',translateY:[20,0],opacity:[0,1],duration:700,delay:400,easing:'easeOutBack'});
 });
+
+// ════ ORBIT — positions only, labels stay upright ════
+const ORBS=[
+  {id:'oi1',a:0,  r:140},{id:'oi2',a:60, r:140},
+  {id:'oi3',a:120,r:140},{id:'oi4',a:180,r:140},
+  {id:'oi5',a:240,r:140},{id:'oi6',a:300,r:140}
+];
+function placeOrbit(angleOffset){
+  ORBS.forEach(o=>{
+    const el=document.getElementById(o.id);if(!el)return;
+    const a=(o.a+angleOffset)*Math.PI/180;
+    el.style.left=`calc(50% + ${Math.cos(a)*o.r}px)`;
+    el.style.top =`calc(50% + ${Math.sin(a)*o.r}px)`;
+    el.style.transform='translate(-50%,-50%)';
+  });
+}
+onVis('#orbitScene',()=>{
+  anime({targets:'#orbitTitle',translateY:[-20,0],opacity:[0,1],duration:700,easing:'easeOutQuad'});
+  placeOrbit(0);
+  ORBS.forEach((o,i)=>{
+    const el=document.getElementById(o.id);
+    anime({targets:el,opacity:[0,1],scale:[0,1],delay:i*120+200,duration:600,easing:'easeOutBack'});
+  });
+  if(reduceMotion) return;
+  const state={a:0};
+  anime({targets:state,a:360,duration:30000,easing:'linear',loop:true,
+    update(){ placeOrbit(state.a); }
+  });
+  anime({targets:'.ring-1',rotate:['0deg','360deg'], duration:22000,easing:'linear',loop:true});
+  anime({targets:'.ring-2',rotate:['0deg','-360deg'],duration:38000,easing:'linear',loop:true});
+},0.1);
 
 // ════ 3D TILT ════
   document.querySelectorAll('.tilt-card').forEach(card=>{

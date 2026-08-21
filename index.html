@@ -1,19 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Unbounded:wght@300;400;700;900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Vishnu V.S. — statistician and data analyst in Kerala. M.Sc. Applied Statistics & Data Analytics. Risk modelling, Bayesian inference, and machine learning.">
+<meta name="description" content="Vishnu V.S. — statistician and aspiring data scientist in Kerala. M.Sc. Applied Statistics & Data Analytics. Survival modeling, machine learning, and clinical data operations.">
 <meta name="author" content="Vishnu V.S.">
-<meta property="og:title" content="Vishnu V.S. — Statistician & Data Analyst">
-<meta property="og:description" content="Portfolio of Vishnu V.S.: risk analysis, Bayesian inference, and applied machine learning.">
+<meta property="og:title" content="Vishnu V.S. — Statistician & Aspiring Data Scientist">
+<meta property="og:description" content="Portfolio of Vishnu V.S.: statistical modeling, survival analysis, and applied machine learning.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/my-photo.png">
+<meta property="og:url" content="https://vishnuvinodsheeja.github.io/">
+<meta property="og:image" content="https://vishnuvinodsheeja.github.io/assets/my-photo.png">
 <meta name="theme-color" content="#050508">
+<link rel="canonical" href="https://vishnuvinodsheeja.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23050508'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial Black,sans-serif' font-size='28' fill='%2300e5ff'%3EVS%3C/text%3E%3C/svg%3E">
-<title>Vishnu V.S. — Statistician & Data Analyst</title>
+<title>Vishnu V.S. — Statistician & Aspiring Data Scientist</title>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Vishnu V.S.","jobTitle":"Aspiring Data Scientist","email":"mailto:vinodsvishnu37@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Kollam","addressRegion":"Kerala","addressCountry":"IN"},"url":"https://vishnuvinodsheeja.github.io/","sameAs":["https://linkedin.com/in/vishnu-v-s-61616","https://github.com/Vishnuvinodsheeja"]}
+</script>
+<script>try{var t=localStorage.getItem('theme');if(t==='light'||(!t&&matchMedia('(prefers-color-scheme: light)').matches))document.documentElement.classList.add('light')}catch(e){}</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -79,7 +88,10 @@ body,nav,.section,.skill-card,.proj-card,.award-card,.detail-row,.about-bio,.orb
 #theme-btn .icon-moon{color:var(--cyan)}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font-family:'Space Mono','Courier New',monospace;overflow-x:hidden;cursor:none}
-@media (pointer:coarse){body,#theme-btn{cursor:auto}#cur,#cur-ring{display:none}}
+@media (pointer:coarse){body,#theme-btn,.nav-toggle{cursor:auto}#cur,#cur-ring{display:none}}
+a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:6000;padding:10px 16px;background:var(--cyan);color:#000;font-size:0.7rem;letter-spacing:2px;text-transform:uppercase;text-decoration:none}
+.skip-link:focus{left:8vw}
 
 /* ── CURSOR ── */
 #cur{position:fixed;width:8px;height:8px;background:var(--cyan);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:screen}
@@ -179,10 +191,8 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
 .skill-card:hover::after{width:100%}
 .sk-icon{font-size:1.6rem;margin-bottom:16px;display:block}
 .sk-cat{font-size:0.55rem;letter-spacing:3px;text-transform:uppercase;color:var(--cyan);margin-bottom:8px}
-.sk-name{font-family:'Unbounded','Arial Black',sans-serif;font-size:1rem;font-weight:700;color:var(--text);margin-bottom:20px;line-height:1.3}
-.sk-bar{height:1px;background:rgba(255,255,255,0.06);margin-top:16px}
-.sk-fill{height:1px;width:0;background:linear-gradient(90deg,var(--violet),var(--cyan))}
-.sk-pct{font-size:0.55rem;letter-spacing:1px;color:var(--dim);margin-top:8px}
+.sk-name{font-family:'Unbounded','Arial Black',sans-serif;font-size:1rem;font-weight:700;color:var(--text);margin-bottom:12px;line-height:1.3}
+.sk-detail{font-size:0.72rem;line-height:1.6;color:var(--dim)}
 
 /* ── EXPERIENCE ── */
 .exp-timeline{position:relative;padding-left:32px}
@@ -333,12 +343,21 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
   .section{padding:90px 8vw}
   .hero{padding:100px 6vw 60px}
 }
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important}
+  .ticker-inner,.float-sym,.glitch::before,.glitch::after,.scroll-line::after{animation:none !important}
+  #cur,#cur-ring,#particle-canvas,#hero-aura{display:none !important}
+  body{cursor:auto}
+}
 </style>
+<noscript><style>.hero-eyebrow,.hero-role,.hero-cta-row,.scroll-ind,#heroStats,.about-bio,.about-details,.skill-card,.proj-card,.edu-card,.award-card,#ctitle,#csub,#clinks,.about-photo{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
+<a class="skip-link" href="#about">Skip to content</a>
 
 <!-- LOADER -->
-<div id="loader">
+<div id="loader" role="status" aria-live="polite">
   <div id="loader-pct">00</div>
   <div id="loader-bar-wrap"><div id="loader-bar"></div></div>
   <div id="loader-text">Initialising Portfolio</div>
@@ -372,11 +391,11 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
 </nav>
 
 <!-- PARTICLE CANVAS -->
-<canvas id="particle-canvas"></canvas>
+<canvas id="particle-canvas" aria-hidden="true"></canvas>
 
 <!-- HERO -->
-<section class="hero" id="home">
-  <canvas id="markov-bg"></canvas>
+<section class="hero" id="home" tabindex="-1">
+  <canvas id="markov-bg" aria-hidden="true"></canvas>
   <div id="hero-aura"></div>
 
   <!-- Floating ambient math symbols (antigravity atmosphere) -->
@@ -392,12 +411,12 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
   <span class="float-sym" style="left:78%; top:82%; animation-duration:10s; animation-delay:3.5s">θ*</span>
   <span class="float-sym" style="left:8%;  top:85%; animation-duration:11s; animation-delay:6s">α</span>
   <span class="float-sym" style="left:95%; top:75%; animation-duration:8s;  animation-delay:1s">σ²</span>
-  <p class="hero-eyebrow">// Statistician &amp; Data Analyst</p>
+  <p class="hero-eyebrow">// Statistician &amp; Aspiring Data Scientist</p>
   <h1 class="hero-name">
-    <span class="word" id="w1"></span>
-    <span class="word glitch highlight" id="w2" data-text="V. S."></span>
+    <span class="word" id="w1">Vishnu</span>
+    <span class="word glitch highlight" id="w2" data-text="V. S.">V. S.</span>
   </h1>
-  <p class="hero-role">Risk analysis, Bayesian inference, and applied machine learning</p>
+  <p class="hero-role">Biostatistics, clinical data operations, and applied machine learning</p>
   <div class="hero-cta-row">
     <a href="mailto:vinodsvishnu37@gmail.com" class="btn-primary"><i class="fas fa-envelope"></i> Get in Touch</a>
     <a href="assets/Vishnu_VS_CV.pdf" class="btn-ghost" download>Download CV <i class="fas fa-download"></i></a>
@@ -405,8 +424,8 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
   </div>
   <div class="hero-stats" id="heroStats">
     <div class="h-stat"><div class="h-stat-num" id="hsn1">0</div><div class="h-stat-label">CGPA M.Sc.</div></div>
-    <div class="h-stat"><div class="h-stat-num" id="hsn2">0</div><div class="h-stat-label">Degrees</div></div>
-    <div class="h-stat"><div class="h-stat-num" id="hsn3">0</div><div class="h-stat-label">Core Skills</div></div>
+    <div class="h-stat"><div class="h-stat-num" id="hsn2">0</div><div class="h-stat-label">CGPA B.Sc.</div></div>
+    <div class="h-stat"><div class="h-stat-num" id="hsn3">0</div><div class="h-stat-label">Projects</div></div>
   </div>
   <div class="scroll-ind"><div class="scroll-line"></div>Scroll to explore</div>
 </section>
@@ -414,22 +433,22 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
 <!-- TICKER -->
 <div class="ticker">
   <div class="ticker-inner">
-    <span class="tick-item">Risk Analysis<span class="tick-sep">◆</span></span>
+    <span class="tick-item">Survival Analysis<span class="tick-sep">◆</span></span>
     <span class="tick-item">Bayesian Inference<span class="tick-sep">◆</span></span>
     <span class="tick-item">LSTM · RNN · CNN<span class="tick-sep">◆</span></span>
-    <span class="tick-item">Survival Analysis<span class="tick-sep">◆</span></span>
     <span class="tick-item">Time-Series<span class="tick-sep">◆</span></span>
     <span class="tick-item">Python &amp; R<span class="tick-sep">◆</span></span>
-    <span class="tick-item">Power BI · Tableau<span class="tick-sep">◆</span></span>
-    <span class="tick-item">SQL · SPSS<span class="tick-sep">◆</span></span>
-    <span class="tick-item">Risk Analysis<span class="tick-sep">◆</span></span>
+    <span class="tick-item">Power BI · Tableau · Looker<span class="tick-sep">◆</span></span>
+    <span class="tick-item">SQL · SPSS · Excel<span class="tick-sep">◆</span></span>
+    <span class="tick-item">Hypothesis Testing<span class="tick-sep">◆</span></span>
+    <span class="tick-item">Survival Analysis<span class="tick-sep">◆</span></span>
     <span class="tick-item">Bayesian Inference<span class="tick-sep">◆</span></span>
     <span class="tick-item">LSTM · RNN · CNN<span class="tick-sep">◆</span></span>
-    <span class="tick-item">Survival Analysis<span class="tick-sep">◆</span></span>
     <span class="tick-item">Time-Series<span class="tick-sep">◆</span></span>
     <span class="tick-item">Python &amp; R<span class="tick-sep">◆</span></span>
-    <span class="tick-item">Power BI · Tableau<span class="tick-sep">◆</span></span>
-    <span class="tick-item">SQL · SPSS<span class="tick-sep">◆</span></span>
+    <span class="tick-item">Power BI · Tableau · Looker<span class="tick-sep">◆</span></span>
+    <span class="tick-item">SQL · SPSS · Excel<span class="tick-sep">◆</span></span>
+    <span class="tick-item">Hypothesis Testing<span class="tick-sep">◆</span></span>
   </div>
 </div>
 
@@ -443,16 +462,16 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
         <img src="assets/my-photo.png" alt="Portrait of Vishnu V.S.">
       </div>
       <div class="about-bio" id="aboutBio">
-        I'm a statistician and data analyst with a fascination for the <strong>mathematics of uncertainty</strong>. My work sits where classical statistical theory meets applied modelling — from Bayesian reasoning and machine learning to operational risk in microfinance.
+        I'm a statistician and aspiring data scientist with a strong foundation in <strong>machine learning, statistical modelling, and exploratory data analysis</strong>. I work in Python, R, and SQL, with academic and project experience in predictive analytics and survival modelling.
         <br><br>
-        I hold an M.Sc. in Applied Statistics and Data Analytics from the University of Kerala (CGPA: 8.28) and a B.Sc. in Statistics from Govt. College Karyavattom. Most recently I was <strong>Assistant Manager – Risk Analyst</strong> at Asirvad Microfinance, building cash-tracking systems and strengthening branch compliance.
+        I hold an M.Sc. in Applied Statistics and Data Analytics from the University of Kerala (CGPA: 8.28) and a B.Sc. in Statistics (CGPA: 7.29). I am looking to contribute to <strong>biostatistics, clinical data operations</strong>, and applied analytics in a corporate setting. Most recently I was Assistant Manager – Cash Management at Asirvad Microfinance, covering zonal operations and strategic analysis.
       </div>
     </div>
     <div class="about-details" id="aboutDetails">
       <div class="detail-row"><span class="detail-key">Degree</span><span class="detail-val">M.Sc. Applied Statistics &amp; Data Analytics</span></div>
       <div class="detail-row"><span class="detail-key">University</span><span class="detail-val">University of Kerala</span></div>
-      <div class="detail-row"><span class="detail-key">CGPA</span><span class="detail-val">8.28 / 10</span></div>
-      <div class="detail-row"><span class="detail-key">Recent role</span><span class="detail-val">AM – Risk Analyst, Asirvad</span></div>
+      <div class="detail-row"><span class="detail-key">M.Sc. / B.Sc. CGPA</span><span class="detail-val">8.28 / 7.29</span></div>
+      <div class="detail-row"><span class="detail-key">Recent role</span><span class="detail-val">AM – Cash Management, Asirvad</span></div>
       <div class="detail-row"><span class="detail-key">Location</span><span class="detail-val">Kollam, Kerala, India</span></div>
       <div class="detail-row"><span class="detail-key">Status</span><span class="detail-val" style="color:var(--green)">● Open to Opportunities</span></div>
     </div>
@@ -464,12 +483,12 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
   <p class="section-tag">02 / Capabilities</p>
   <h2 class="section-title">Technical Arsenal</h2>
   <div class="skills-grid" id="skillsGrid">
-    <div class="skill-card tilt-card"><span class="sk-icon">🎲</span><div class="sk-cat">Statistical Methods</div><div class="sk-name">Bayesian &amp; Inference</div><div class="sk-bar"><div class="sk-fill" data-w="95"></div></div><div class="sk-pct">95%</div></div>
-    <div class="skill-card tilt-card"><span class="sk-icon">🧠</span><div class="sk-cat">Machine Learning</div><div class="sk-name">LSTM / RF / SVM / KNN</div><div class="sk-bar"><div class="sk-fill" data-w="88"></div></div><div class="sk-pct">88%</div></div>
-    <div class="skill-card tilt-card"><span class="sk-icon">📈</span><div class="sk-cat">Survival Modeling</div><div class="sk-name">Cox Hazard Models</div><div class="sk-bar"><div class="sk-fill" data-w="90"></div></div><div class="sk-pct">90%</div></div>
-    <div class="skill-card tilt-card"><span class="sk-icon">🐍</span><div class="sk-cat">Programming</div><div class="sk-name">Python &amp; R</div><div class="sk-bar"><div class="sk-fill" data-w="92"></div></div><div class="sk-pct">92%</div></div>
-    <div class="skill-card tilt-card"><span class="sk-icon">📊</span><div class="sk-cat">Visualization</div><div class="sk-name">Power BI &amp; Tableau</div><div class="sk-bar"><div class="sk-fill" data-w="82"></div></div><div class="sk-pct">82%</div></div>
-    <div class="skill-card tilt-card"><span class="sk-icon">🗄</span><div class="sk-cat">Data Management</div><div class="sk-name">SQL &amp; SPSS</div><div class="sk-bar"><div class="sk-fill" data-w="85"></div></div><div class="sk-pct">85%</div></div>
+    <div class="skill-card tilt-card"><span class="sk-icon">🐍</span><div class="sk-cat">Languages</div><div class="sk-name">Python, R &amp; SQL</div><div class="sk-detail">Core stack for modelling, analysis, and data wrangling.</div></div>
+    <div class="skill-card tilt-card"><span class="sk-icon">🎲</span><div class="sk-cat">Statistical Methods</div><div class="sk-name">Inference &amp; Survival</div><div class="sk-detail">Hypothesis testing, Bayesian statistics, survival analysis.</div></div>
+    <div class="skill-card tilt-card"><span class="sk-icon">🧠</span><div class="sk-cat">Machine Learning</div><div class="sk-name">Predictive Models</div><div class="sk-detail">LSTM, Random Forest, KNN, SVM, logistic regression, NLP.</div></div>
+    <div class="skill-card tilt-card"><span class="sk-icon">🧬</span><div class="sk-cat">Deep Learning</div><div class="sk-name">CNN &amp; RNN</div><div class="sk-detail">Sequence and representation models for structured signals.</div></div>
+    <div class="skill-card tilt-card"><span class="sk-icon">📊</span><div class="sk-cat">Visualization</div><div class="sk-name">BI &amp; Plotting</div><div class="sk-detail">Tableau, Power BI, Looker, Matplotlib, Seaborn.</div></div>
+    <div class="skill-card tilt-card"><span class="sk-icon">🗄</span><div class="sk-cat">Data Tools</div><div class="sk-name">SPSS &amp; Excel</div><div class="sk-detail">Survey analysis, reporting, and operational MIS work.</div></div>
   </div>
 </section>
 
@@ -481,12 +500,12 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
     <div class="exp-item" id="expItem">
       <div class="exp-period">Jan 2025 — May 2025 · Thrissur</div>
       <div class="exp-co">Asirvad Microfinance Pvt. Ltd.</div>
-      <div class="exp-title">Assistant Manager – Risk Analyst</div>
+      <div class="exp-title">Assistant Manager – Cash Management, Zonal Operations &amp; Strategic Analysis</div>
       <ul class="exp-list" id="expList">
-        <li>Developed a cash deposit tracker to identify non-compliant branches, improving efficiency and reducing discrepancies.</li>
-        <li>Coordinated with zonal managers to streamline communication and strengthen compliance across branches.</li>
-        <li>Monitored daily cash flow and mitigated risks related to fraud and financial irregularities.</li>
-        <li>Applied regression analysis to identify drivers of loan repayment and default, supporting underwriting decisions.</li>
+        <li>Managed regional financial performance tracking and liquidity for high-volume transactions, supporting month-on-month stability.</li>
+        <li>Established standard operating procedures for regional reporting, targeting full data integrity and cross-departmental alignment.</li>
+        <li>Designed and deployed MIS dashboards to visualize regional metrics for performance reviews and proactive decisions.</li>
+        <li>Coordinated inter-departmental teams to resolve operational discrepancies and improve client satisfaction.</li>
       </ul>
     </div>
   </div>
@@ -500,19 +519,19 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
     <div class="proj-card tilt-card">
       <div class="proj-num">01</div>
       <div class="proj-card-inner">
-        <div class="proj-tag">Time-Series · Machine Learning</div>
-        <div class="proj-name">Equity Price Prediction</div>
-        <p class="proj-desc">Built and benchmarked LSTM, Random Forest, and KNN models to forecast Kotak Mahindra Bank stock prices. Feature engineering from rolling statistics, momentum, and volume; LSTM achieved the lowest RMSE of 68.9.</p>
-        <div class="proj-chips"><span class="chip">LSTM</span><span class="chip">Random Forest</span><span class="chip">KNN</span><span class="chip">Python</span></div>
+        <div class="proj-tag">Survival Analysis · Statistics</div>
+        <div class="proj-name">Time-to-Event Modeling</div>
+        <p class="proj-desc">Conducted survival analysis to model time-to-event data, analyze survival curves, and isolate prognostic indicators that explain underlying trends.</p>
+        <div class="proj-chips"><span class="chip">Survival</span><span class="chip">R</span><span class="chip">Statistics</span></div>
       </div>
     </div>
     <div class="proj-card tilt-card">
       <div class="proj-num">02</div>
       <div class="proj-card-inner">
-        <div class="proj-tag">Clinical Data · Statistics</div>
-        <div class="proj-name">Lung Cancer Survival Analysis</div>
-        <p class="proj-desc">Applied Cox Proportional Hazards and Kaplan-Meier estimators to clinical lung cancer datasets, modeling patient survival curves and quantifying covariate effects on time-to-event outcomes.</p>
-        <div class="proj-chips"><span class="chip">Cox PH</span><span class="chip">Kaplan-Meier</span><span class="chip">R</span><span class="chip">Survival</span></div>
+        <div class="proj-tag">Time-Series · Machine Learning</div>
+        <div class="proj-name">Financial Forecasting</div>
+        <p class="proj-desc">Developed and compared LSTM, Random Forest, and KNN models to predict Kotak Mahindra Bank stock prices from historical market series.</p>
+        <div class="proj-chips"><span class="chip">LSTM</span><span class="chip">Random Forest</span><span class="chip">KNN</span><span class="chip">Python</span></div>
       </div>
     </div>
     <div class="proj-card tilt-card">
@@ -520,48 +539,16 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
       <div class="proj-card-inner">
         <div class="proj-tag">Survey Data · SPSS</div>
         <div class="proj-name">Lifestyle Disease Analysis</div>
-        <p class="proj-desc">Conducted trend analysis on lifestyle-disease survey data, quantifying prevalence patterns and isolating key risk factors to support public-health insight.</p>
+        <p class="proj-desc">Used SPSS to identify trends, correlations, and risk factors associated with lifestyle diseases in survey data.</p>
         <div class="proj-chips"><span class="chip">SPSS</span><span class="chip">EDA</span><span class="chip">Trend Analysis</span></div>
-      </div>
-    </div>
-    <div class="proj-card tilt-card">
-      <div class="proj-num">04</div>
-      <div class="proj-card-inner">
-        <div class="proj-tag">Finance · Risk Modeling</div>
-        <div class="proj-name">Microfinance Risk Engine</div>
-        <p class="proj-desc">Regression-driven default and cash-compliance tooling for microfinance operations. Built during the risk-analyst role at Asirvad to support branch monitoring and underwriting.</p>
-        <div class="proj-chips"><span class="chip">Regression</span><span class="chip">SQL</span><span class="chip">Risk Analysis</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ORBIT / CONTRIBUTIONS -->
-<div class="orbit-wrap" id="orbitSec">
-  <div style="max-width:1100px;margin:0 auto">
-    <p class="section-tag" style="margin-bottom:16px">05 / Industry Work</p>
-    <h2 class="section-title" style="margin-bottom:0" id="orbitTitle">Asirvad Microfinance<br><span style="color:var(--cyan)">Risk Contributions</span></h2>
-  </div>
-  <div class="orbit-scene" id="orbitScene">
-    <div class="orbit-ring ring-1"></div>
-    <div class="orbit-ring ring-2"></div>
-    <div class="orbit-hub">
-      🏛
-      <div class="orbit-hub-name">ASIRVAD</div>
-      <div class="orbit-hub-sub">Microfinance</div>
-    </div>
-    <div class="o-item" id="oi1">📊Regression Analysis</div>
-    <div class="o-item" id="oi2">🛡Risk Mitigation</div>
-    <div class="o-item" id="oi3">💰Cash Tracking</div>
-    <div class="o-item" id="oi4">⚡Branch Compliance</div>
-    <div class="o-item" id="oi5">🗄Data Pipelines</div>
-    <div class="o-item" id="oi6">🧠Predictive Models</div>
-  </div>
-</div>
-
 <!-- EDUCATION -->
 <section class="section" id="education" style="background:var(--surface)">
-  <p class="section-tag">06 / Education</p>
+  <p class="section-tag">05 / Education</p>
   <h2 class="section-title">Academic Path</h2>
   <div class="edu-grid" id="eduGrid">
     <div class="edu-card">
@@ -572,14 +559,14 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
     <div class="edu-card">
       <div class="edu-period">2019 — 2022</div>
       <div class="edu-deg">B.Sc. Statistics</div>
-      <div class="edu-school">Govt. College Karyavattom, University of Kerala</div>
+      <div class="edu-school">Govt. College Karyavattom, University of Kerala · CGPA 7.29 / 10</div>
     </div>
   </div>
 </section>
 
 <!-- AWARDS -->
 <section class="section" id="awards">
-  <p class="section-tag">07 / Recognition</p>
+  <p class="section-tag">06 / Recognition</p>
   <h2 class="section-title">Achievements</h2>
   <div class="awards-grid" id="awardsGrid">
     <div class="award-card tilt-card"><span class="aw-icon">🏅</span><div class="aw-title">Central Sector Scholarship</div><div class="aw-sub">Government of India — Merit-based national scholarship awarded to top-performing students.</div></div>
@@ -591,9 +578,9 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
 <!-- CONTACT -->
 <section class="contact-wrap" id="contact">
   <div class="contact-inner">
-    <p class="section-tag" style="margin-bottom:24px">08 / Contact</p>
+    <p class="section-tag" style="margin-bottom:24px">07 / Contact</p>
     <h2 class="contact-heading" id="ctitle">Let's<em>Work Together.</em></h2>
-    <p class="contact-sub" id="csub">Open to data science and risk-analytics roles, research collaborations, and genuinely interesting problems.</p>
+    <p class="contact-sub" id="csub">Open to biostatistics, clinical data operations, and applied analytics roles.</p>
     <div class="contact-links" id="clinks">
       <a href="mailto:vinodsvishnu37@gmail.com" class="btn-primary"><i class="fas fa-envelope"></i> Email</a>
       <a href="https://linkedin.com/in/vishnu-v-s-61616" target="_blank" rel="noopener noreferrer" class="btn-ghost">LinkedIn</a>
@@ -713,7 +700,9 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
 
   // ── Main draw loop ──
   let raf;
+  let heroVisible = true;
   function draw(ts){
+    if(document.hidden || !heroVisible){ raf=null; return; }
     raf = requestAnimationFrame(draw);
     ctx.clearRect(0,0,cv.width,cv.height);
 
@@ -842,30 +831,56 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
 
   resize();
   window.addEventListener('resize', resize);
-  requestAnimationFrame(draw);
+  document.addEventListener('visibilitychange',()=>{
+    if(!document.hidden && !raf) raf=requestAnimationFrame(draw);
+  });
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(es=>{
+      heroVisible=es[0].isIntersecting;
+      if(heroVisible && !raf && !document.hidden) raf=requestAnimationFrame(draw);
+    },{threshold:0.05}).observe(cv);
+  }
+  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    requestAnimationFrame(draw);
+  }
 })();
 // ════ END MARKOV ════
 
 
+const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 const cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
-let mx=-200,my=-200,rx=-200,ry=-200;
-document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
-(function loop(){cur.style.left=mx+'px';cur.style.top=my+'px';rx+=(mx-rx)*.1;ry+=(my-ry)*.1;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(loop);})();
-document.querySelectorAll('a,button,.skill-card,.proj-card,.award-card').forEach(el=>{
-  el.addEventListener('mouseenter',()=>anime({targets:cur,width:20,height:20,backgroundColor:'#7c3aed',duration:200,easing:'easeOutQuad'}));
-  el.addEventListener('mouseleave',()=>anime({targets:cur,width:8,height:8,backgroundColor:'#00e5ff',duration:200,easing:'easeOutQuad'}));
-});
+if(!reduceMotion && cur && ring){
+  let mx=-200,my=-200,rx=-200,ry=-200;
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
+  (function loop(){cur.style.left=mx+'px';cur.style.top=my+'px';rx+=(mx-rx)*.1;ry+=(my-ry)*.1;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(loop);})();
+  document.querySelectorAll('a,button,.skill-card,.proj-card,.award-card').forEach(el=>{
+    el.addEventListener('mouseenter',()=>anime({targets:cur,width:20,height:20,backgroundColor:'#7c3aed',duration:200,easing:'easeOutQuad'}));
+    el.addEventListener('mouseleave',()=>anime({targets:cur,width:8,height:8,backgroundColor:'#00e5ff',duration:200,easing:'easeOutQuad'}));
+  });
+}
 
 // ════ LOADER ════
+function dismissLoader(){
+  const loader=document.getElementById('loader');
+  loader.style.display='none';
+  loader.setAttribute('aria-hidden','true');
+  startHero();
+}
 const pctEl=document.getElementById('loader-pct'),barEl=document.getElementById('loader-bar');
-const loadObj={val:0};
-anime({
-  targets:loadObj,val:100,duration:1800,easing:'easeInOutQuart',
-  update(){ pctEl.textContent=String(Math.round(loadObj.val)).padStart(2,'0'); barEl.style.width=loadObj.val+'%'; },
-  complete(){
-    anime({targets:'#loader',opacity:[1,0],duration:600,delay:200,easing:'easeInQuad',complete(){document.getElementById('loader').style.display='none';startHero();}});
-  }
-});
+if(reduceMotion || sessionStorage.getItem('seenLoader')){
+  dismissLoader();
+} else {
+  sessionStorage.setItem('seenLoader','1');
+  const loadObj={val:0};
+  anime({
+    targets:loadObj,val:100,duration:1800,easing:'easeInOutQuart',
+    update(){ pctEl.textContent=String(Math.round(loadObj.val)).padStart(2,'0'); barEl.style.width=loadObj.val+'%'; },
+    complete(){
+      anime({targets:'#loader',opacity:[1,0],duration:600,delay:200,easing:'easeInQuad',complete(){dismissLoader();}});
+    }
+  });
+}
 
 // ════ HERO ENTRANCE ════
 function buildLetters(id,text,accentClass=''){
@@ -873,6 +888,15 @@ function buildLetters(id,text,accentClass=''){
   el.innerHTML=text.split('').map(ch=>`<span class="${accentClass}" style="display:inline-block;opacity:0;transform:translateY(80%)">${ch}</span>`).join('');
 }
 function startHero(){
+  if(reduceMotion){
+    document.querySelectorAll('.hero-eyebrow,.hero-role,.hero-cta-row,.scroll-ind,#heroStats').forEach(el=>{
+      el.style.opacity='1'; el.style.transform='none';
+    });
+    document.getElementById('hsn1').textContent='8.28';
+    document.getElementById('hsn2').textContent='7.29';
+    document.getElementById('hsn3').textContent='3';
+    return;
+  }
   buildLetters('w1','Vishnu');
   buildLetters('w2','V. S.','accent');
 
@@ -884,10 +908,9 @@ function startHero(){
     .add({targets:'.hero-cta-row',translateY:[20,0],opacity:[0,1],duration:600},'-=300')
     .add({targets:'.scroll-ind',opacity:[0,1],duration:500},'-=200');
 
-  // stats with counters
   setTimeout(()=>{
     anime({targets:'#heroStats',opacity:[0,1],translateY:[20,0],duration:700,easing:'easeOutQuad'});
-    [['hsn1',8.28,2],['hsn2',2,0],['hsn3',10,0]].forEach(([id,t,d])=>{
+    [['hsn1',8.28,2],['hsn2',7.29,2],['hsn3',3,0]].forEach(([id,t,d])=>{
       const obj={v:0},el=document.getElementById(id);
       anime({targets:obj,v:t,duration:1600,easing:'easeOutExpo',update(){el.textContent=d>0?obj.v.toFixed(d):Math.round(obj.v);}});
     });
@@ -929,11 +952,6 @@ onVis('#aboutDetails',el=>{
 // SKILLS
 onVis('#skillsGrid',()=>{
   anime({targets:'#skillsGrid .skill-card',scale:[0.9,1],opacity:[0,1],delay:anime.stagger(100),duration:700,easing:'easeOutBack'});
-  setTimeout(()=>{
-    document.querySelectorAll('.sk-fill').forEach((f,i)=>{
-      anime({targets:f,width:['0%',f.dataset.w+'%'],duration:1400,delay:i*90,easing:'easeInOutQuart'});
-    });
-  },500);
 });
 
 // EXP
@@ -963,49 +981,9 @@ onVis('#ctitle',()=>{
   anime({targets:'#clinks',translateY:[20,0],opacity:[0,1],duration:700,delay:400,easing:'easeOutBack'});
 });
 
-// ════ ORBIT (Anime.js) ════
-const ORBS=[
-  {id:'oi1',a:0,  r:140},{id:'oi2',a:60, r:140},
-  {id:'oi3',a:120,r:140},{id:'oi4',a:180,r:140},
-  {id:'oi5',a:240,r:140},{id:'oi6',a:300,r:140}
-];
-onVis('#orbitScene',()=>{
-  anime({targets:'#orbitTitle',translateY:[-20,0],opacity:[0,1],duration:700,easing:'easeOutQuad'});
-
-  // Position & pop in items
-  ORBS.forEach((o,i)=>{
-    const el=document.getElementById(o.id);
-    const rad=o.a*Math.PI/180;
-    el.style.left=`calc(50% + ${Math.cos(rad)*o.r}px)`;
-    el.style.top =`calc(50% + ${Math.sin(rad)*o.r}px)`;
-    el.style.transform='translate(-50%,-50%)';
-    anime({targets:el,opacity:[0,1],scale:[0,1],delay:i*120+200,duration:600,easing:'easeOutBack'});
-  });
-
-  // Continuous spin
-  const state={a:0};
-  anime({targets:state,a:360,duration:30000,easing:'linear',loop:true,
-    update(){
-      ORBS.forEach(o=>{
-        const el=document.getElementById(o.id);if(!el)return;
-        const a=(o.a+state.a)*Math.PI/180;
-        el.style.left=`calc(50% + ${Math.cos(a)*o.r}px)`;
-        el.style.top =`calc(50% + ${Math.sin(a)*o.r}px)`;
-        // Keep label upright: counter-rotate, then clamp so text never flips past 90°
-        let cr = -state.a % 360;
-        // If the item's absolute angle puts it in the "bottom half", flip 180° to stay readable
-        const absAngle = (o.a + state.a) % 360;
-        if(absAngle > 90 && absAngle < 270) cr += 180;
-        el.style.transform=`translate(-50%,-50%) rotate(${cr}deg)`;
-      });
-    }
-  });
-  anime({targets:'.ring-1',rotate:['0deg','360deg'], duration:22000,easing:'linear',loop:true});
-  anime({targets:'.ring-2',rotate:['0deg','-360deg'],duration:38000,easing:'linear',loop:true});
-},0.1);
-
 // ════ 3D TILT ════
-document.querySelectorAll('.tilt-card').forEach(card=>{
+  document.querySelectorAll('.tilt-card').forEach(card=>{
+  if(reduceMotion) return;
   card.addEventListener('mousemove',e=>{
     const r=card.getBoundingClientRect();
     const dx=(e.clientX-r.left)/r.width-.5;
@@ -1018,7 +996,8 @@ document.querySelectorAll('.tilt-card').forEach(card=>{
 });
 
 // ════ MAGNETIC BUTTONS ════
-document.querySelectorAll('.btn-primary,.btn-ghost').forEach(btn=>{
+  document.querySelectorAll('.btn-primary,.btn-ghost').forEach(btn=>{
+  if(reduceMotion) return;
   btn.addEventListener('mousemove',e=>{
     const r=btn.getBoundingClientRect();
     anime({targets:btn,translateX:(e.clientX-r.left-r.width/2)*.25,translateY:(e.clientY-r.top-r.height/2)*.25,duration:300,easing:'easeOutQuad'});
@@ -1041,31 +1020,32 @@ onVis('.section-title',el=>{
   const btn  = document.getElementById('theme-btn');
   const sun  = btn.querySelector('.icon-sun');
   const moon = btn.querySelector('.icon-moon');
-  let light  = false;
+  const stored = localStorage.getItem('theme');
+  let light = stored ? stored === 'light' : window.matchMedia('(prefers-color-scheme: light)').matches;
 
-  // Initial: dark mode, moon visible
-  sun.style.transform  = 'translateY(120%)';
-  sun.style.opacity    = '0';
-  moon.style.transform = 'translateY(0%)';
-  moon.style.opacity   = '1';
+  function applyIcons(){
+    if(light){
+      sun.style.transform='translateY(0%)'; sun.style.opacity='1';
+      moon.style.transform='translateY(-120%)'; moon.style.opacity='0';
+    } else {
+      sun.style.transform='translateY(120%)'; sun.style.opacity='0';
+      moon.style.transform='translateY(0%)'; moon.style.opacity='1';
+    }
+  }
+  document.documentElement.classList.toggle('light', light);
+  applyIcons();
 
   btn.addEventListener('click', ()=>{
     light = !light;
     document.documentElement.classList.toggle('light', light);
-
-    if(light){
-      anime({ targets: moon, translateY:['0%','-120%'], opacity:[1,0], duration:400, easing:'easeInBack' });
-      anime({ targets: sun,  translateY:['120%','0%'],  opacity:[0,1], duration:400, easing:'easeOutBack', delay:150 });
-    } else {
-      anime({ targets: sun,  translateY:['0%','120%'],  opacity:[1,0], duration:400, easing:'easeInBack' });
-      anime({ targets: moon, translateY:['-120%','0%'], opacity:[0,1], duration:400, easing:'easeOutBack', delay:150 });
-    }
-    anime({ targets: btn, borderColor:['rgba(0,229,255,0.9)','rgba(255,255,255,0.06)'], duration:900, easing:'easeOutQuad' });
+    localStorage.setItem('theme', light ? 'light' : 'dark');
+    applyIcons();
   });
 })();
 
 // ════ PARTICLE EXPLOSION ════
 (function(){
+  if(reduceMotion) return;
   const cv  = document.getElementById('particle-canvas');
   const ctx = cv.getContext('2d');
   function resizePC(){ cv.width=window.innerWidth; cv.height=window.innerHeight; }
@@ -1143,6 +1123,7 @@ onVis('.section-title',el=>{
 
   function loop(){
     requestAnimationFrame(loop);
+    if(document.hidden || reduceMotion) return;
     ctx.clearRect(0,0,cv.width,cv.height);
     for(let p=POOLS.length-1;p>=0;p--){
       const pool=POOLS[p];
@@ -1158,6 +1139,7 @@ onVis('.section-title',el=>{
 
 // ════ ANTIGRAVITY — HERO LEVITATION ════
 (function(){
+  if(reduceMotion) return;
   const hero   = document.getElementById('home');
   const aura   = document.getElementById('hero-aura');
 

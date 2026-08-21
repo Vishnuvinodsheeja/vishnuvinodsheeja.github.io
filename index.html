@@ -253,7 +253,8 @@ nav.scrolled{background:rgba(5,5,8,0.9);border-bottom-color:var(--border);backdr
 .orbit-ring{position:absolute;border-radius:50%;border:1px dashed rgba(0,229,255,0.1)}
 .ring-1{width:280px;height:280px}
 .ring-2{width:460px;height:460px}
-.o-item{position:absolute;background:rgba(5,5,8,0.95);border:1px solid rgba(0,229,255,0.15);padding:10px 16px;font-size:0.72rem;color:var(--text);white-space:nowrap;opacity:0;letter-spacing:0.5px}
+.o-item{position:absolute;left:50%;top:50%;background:rgba(5,5,8,0.95);border:1px solid rgba(0,229,255,0.15);padding:10px 16px;font-size:0.72rem;color:var(--text);white-space:nowrap;opacity:0;letter-spacing:0.5px;transform:translate(-50%,-50%);will-change:transform,opacity;z-index:2}
+:root.light .o-item{background:rgba(240,242,248,0.95)}
 .o-item i{color:var(--cyan);margin-right:7px;font-size:0.7rem}
 
 /* ── CONTACT ── */
@@ -1003,7 +1004,7 @@ onVis('#ctitle',()=>{
   anime({targets:'#clinks',translateY:[20,0],opacity:[0,1],duration:700,delay:400,easing:'easeOutBack'});
 });
 
-// ════ ORBIT — positions only, labels stay upright ════
+// ════ ORBIT — translate only, never rotate labels ════
 const ORBS=[
   {id:'oi1',a:0,  r:140},{id:'oi2',a:60, r:140},
   {id:'oi3',a:120,r:140},{id:'oi4',a:180,r:140},
@@ -1013,17 +1014,18 @@ function placeOrbit(angleOffset){
   ORBS.forEach(o=>{
     const el=document.getElementById(o.id);if(!el)return;
     const a=(o.a+angleOffset)*Math.PI/180;
-    el.style.left=`calc(50% + ${Math.cos(a)*o.r}px)`;
-    el.style.top =`calc(50% + ${Math.sin(a)*o.r}px)`;
-    el.style.transform='translate(-50%,-50%)';
+    const x=Math.cos(a)*o.r;
+    const y=Math.sin(a)*o.r;
+    // Center at hub, then offset — no rotate(), so text stays upright
+    el.style.transform=`translate(calc(-50% + ${x.toFixed(2)}px), calc(-50% + ${y.toFixed(2)}px))`;
   });
 }
 onVis('#orbitScene',()=>{
   anime({targets:'#orbitTitle',translateY:[-20,0],opacity:[0,1],duration:700,easing:'easeOutQuad'});
   placeOrbit(0);
+  // Opacity only — do not animate scale/transform (would overwrite upright translate)
   ORBS.forEach((o,i)=>{
-    const el=document.getElementById(o.id);
-    anime({targets:el,opacity:[0,1],scale:[0,1],delay:i*120+200,duration:600,easing:'easeOutBack'});
+    anime({targets:'#'+o.id,opacity:[0,1],delay:i*120+200,duration:600,easing:'easeOutQuad'});
   });
   if(reduceMotion) return;
   const state={a:0};

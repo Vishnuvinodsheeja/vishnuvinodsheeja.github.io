@@ -3,621 +3,571 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Vishnu V.S. — Administrative Data Officer at SCTIMST working on Health Technology Assessment. M.Sc. Applied Statistics & Data Analytics.">
-<meta name="author" content="Vishnu V.S.">
-<meta property="og:title" content="Vishnu V.S. — Administrative Data Officer · Aspiring Data Scientist">
-<meta property="og:description" content="Portfolio of Vishnu V.S.: Health Technology Assessment at SCTIMST, statistical modeling, and applied machine learning.">
+<title>Vishnu V.S. — Administrative Data Officer · SCTIMST</title>
+<meta name="description" content="Portfolio of Vishnu V.S., Administrative Data Officer at SCTIMST working on Health Technology Assessment. Statistics, machine learning, and clinical data.">
+<link rel="canonical" href="https://vishnuvinodsheeja.github.io/">
 <meta property="og:type" content="website">
+<meta property="og:title" content="Vishnu V.S. — Administrative Data Officer · SCTIMST">
+<meta property="og:description" content="Health Technology Assessment, statistical modeling, and applied machine learning.">
 <meta property="og:url" content="https://vishnuvinodsheeja.github.io/">
 <meta property="og:image" content="https://vishnuvinodsheeja.github.io/assets/my-photo.png">
-<meta name="theme-color" content="#121212">
-<link rel="canonical" href="https://vishnuvinodsheeja.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23121212'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial Black,sans-serif' font-size='26' fill='%23ffdb70'%3EVS%3C/text%3E%3C/svg%3E">
-<title>Vishnu V.S. — Administrative Data Officer · SCTIMST</title>
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="assets/my-photo.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Vishnu V.S.","jobTitle":"Administrative Data Officer","worksFor":{"@type":"Organization","name":"Sree Chitra Tirunal Institute for Medical Sciences and Technology"},"email":"mailto:vinodsvishnu37@gmail.com","telephone":"+919446338988","address":{"@type":"PostalAddress","addressLocality":"Kollam","addressRegion":"Kerala","addressCountry":"IN"},"url":"https://vishnuvinodsheeja.github.io/","sameAs":["https://linkedin.com/in/vishnu-v-s-61616","https://github.com/Vishnuvinodsheeja"]}
+{"@context":"https://schema.org","@type":"Person","name":"Vishnu V.S.","jobTitle":"Administrative Data Officer","worksFor":{"@type":"Organization","name":"Sree Chitra Tirunal Institute for Medical Sciences and Technology"},"email":"mailto:vinodsvishnu37@gmail.com","url":"https://vishnuvinodsheeja.github.io/","sameAs":["https://linkedin.com/in/vishnu-v-s-61616","https://github.com/Vishnuvinodsheeja"]}
 </script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --bg:#121212;
-  --surface:#1e1e1f;
-  --surface-2:#2b2b2c;
-  --border:#383838;
-  --text:#fafafa;
-  --muted:#d6d6d6;
-  --dim:#9a9a9a;
-  --gold:#ffdb70;
-  --gold-soft:#ffbb5a;
-  --shadow:0 24px 80px hsla(0,0%,0%,0.35);
-  --radius:20px;
-  --radius-sm:12px;
-  --font:'Poppins',sans-serif;
-  --sidebar:300px;
+  --bg:#0a0a0a;
+  --card:rgba(12,12,12,.88);
+  --text:#fff;
+  --muted:#808080;
+  --green:#00ff41;
+  --green-2:#33ff33;
+  --green-3:#00c853;
+  --mint:#2af598;
+  --border:rgba(0,255,65,.2);
+  --glow:rgba(0,255,65,.35);
+  --sans:'IBM Plex Sans',sans-serif;
+  --mono:'JetBrains Mono',monospace;
 }
 html{scroll-behavior:smooth}
 body{
-  font-family:var(--font);
+  font-family:var(--sans);
   background:var(--bg);
-  color:var(--text);
-  line-height:1.6;
+  color:var(--green);
   min-height:100vh;
-  padding:15px;
+  overflow-x:hidden;
+  font-weight:500;
 }
+body.calm *{animation:none!important;transition:none!important}
+body.calm .ui-card:hover,body.calm .btn:hover,body.calm .term-fab:hover{transform:none!important;box-shadow:none!important}
+body::before{
+  content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 20% 80%,rgba(0,255,65,.12),transparent 50%),
+    radial-gradient(ellipse at 80% 20%,rgba(0,180,255,.08),transparent 50%),
+    radial-gradient(ellipse at 50% 50%,rgba(42,245,152,.06),transparent 60%);
+  animation:aurora 16s ease-in-out infinite alternate;
+}
+body::after{
+  content:'';position:fixed;inset:0;z-index:9998;pointer-events:none;opacity:.35;
+  background:repeating-linear-gradient(0deg,transparent,transparent 2px,rgba(0,0,0,.03) 2px,rgba(0,0,0,.03) 4px);
+}
+@keyframes aurora{from{filter:hue-rotate(0)}to{filter:hue-rotate(18deg)}}
+canvas#bg-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-button,input,textarea{font:inherit}
+button{font:inherit;cursor:pointer}
 ul{list-style:none}
-.skip-link{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--gold);color:#111;padding:10px 14px;border-radius:8px}
-.skip-link:focus{left:12px}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,[role="tab"]:focus-visible{
-  outline:2px solid var(--gold);outline-offset:3px;
-}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100000;background:var(--green);color:#000;padding:10px 14px;border-radius:8px}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
 
-.page{
-  max-width:1200px;
-  margin:0 auto;
-  display:grid;
-  grid-template-columns:var(--sidebar) 1fr;
-  align-items:start;
-  gap:25px;
-}
+/* Loader */
+.loader{position:fixed;inset:0;z-index:99999;background:#000;display:grid;place-items:center;transition:opacity .5s,visibility .5s}
+.loader.done{opacity:0;visibility:hidden;pointer-events:none}
+.atom{position:relative;width:120px;height:120px}
+.nucleus{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:18px;height:18px;border-radius:50%;background:var(--green);box-shadow:0 0 20px var(--green),0 0 40px var(--green)}
+.orbit{position:absolute;top:50%;left:50%;border:2px solid rgba(0,255,65,.3);border-radius:50%}
+.orbit-1{width:80px;height:80px;margin:-40px 0 0 -40px;animation:spin 2s linear infinite}
+.orbit-2{width:100px;height:60px;margin:-30px 0 0 -50px;transform:rotate(60deg);animation:spin 2.5s linear infinite reverse}
+.orbit-3{width:100px;height:60px;margin:-30px 0 0 -50px;transform:rotate(-60deg);animation:spin 3s linear infinite}
+.electron{position:absolute;width:9px;height:9px;background:var(--green);border-radius:50%;top:-5px;left:50%;margin-left:-4.5px;box-shadow:0 0 12px var(--green)}
+@keyframes spin{to{transform:rotate(360deg)}}
 
-.panel{
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:var(--radius);
-  box-shadow:var(--shadow);
+.shell{position:relative;max-width:1120px;margin:0 auto;padding:28px 20px 120px;display:flex;flex-direction:column;gap:24px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.status{
+  padding:10px 14px;border-radius:999px;font-size:.86rem;font-weight:600;color:#fff;
+  background:rgba(0,255,65,.12);border:1px solid rgba(0,255,65,.35);
+  box-shadow:0 0 20px rgba(0,255,65,.15);animation:pulse 2.5s ease-in-out infinite;
 }
+@keyframes pulse{50%{box-shadow:0 0 28px rgba(0,255,65,.28);border-color:rgba(0,255,65,.55)}}
+.calm-btn{
+  width:44px;height:44px;margin-left:auto;border-radius:12px;
+  background:rgba(255,255,255,.04);border:1px solid rgba(180,180,180,.32);color:#cfcfcf;font-size:18px;
+}
+.calm-btn[aria-pressed="true"]{background:rgba(255,255,255,.12)}
 
-/* Sidebar */
-.sidebar{
-  position:sticky;
-  top:15px;
-  padding:30px 25px;
-  text-align:center;
+.card{
+  position:relative;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:24px;
+  box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.04);
+  backdrop-filter:blur(12px);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
 }
-.avatar{
-  width:150px;height:150px;margin:0 auto 20px;
-  border-radius:30px;overflow:hidden;
-  background:var(--surface-2);
+.card:hover{transform:translateY(-3px);border-color:rgba(0,255,65,.4);box-shadow:0 40px 100px rgba(0,0,0,.65),0 0 50px rgba(0,255,65,.08)}
+.card::before{
+  content:'';position:absolute;inset:-1px;border-radius:21px;padding:1px;
+  background:linear-gradient(135deg,rgba(0,255,65,.4),rgba(0,180,255,.2),rgba(42,245,152,.3));
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .25s;pointer-events:none;
 }
-.avatar img{width:100%;height:100%;object-fit:cover;object-position:center top}
-.sidebar h1{
-  font-size:1.35rem;font-weight:600;letter-spacing:-0.02em;margin-bottom:10px;
-}
-.badge{
-  display:inline-block;
-  background:var(--surface-2);
-  color:var(--gold);
-  font-size:0.72rem;font-weight:500;
-  padding:6px 14px;border-radius:8px;margin-bottom:22px;
-}
-.contact-toggle{
-  display:none;
-  width:100%;
-  margin-top:8px;
-  background:transparent;
-  border:1px solid var(--border);
-  color:var(--gold);
-  border-radius:10px;
-  padding:10px 12px;
-  cursor:pointer;
-}
-.sidebar-contacts{
-  border-top:1px solid var(--border);
-  padding-top:22px;
-  display:flex;flex-direction:column;gap:18px;
-  text-align:left;
-}
-.contact-row{display:flex;gap:14px;align-items:flex-start}
-.contact-icon{
-  width:40px;height:40px;flex-shrink:0;
-  display:grid;place-items:center;
-  border-radius:10px;
-  background:linear-gradient(135deg,hsla(45,100%,71%,0.15),hsla(35,100%,68%,0));
-  color:var(--gold);font-size:0.95rem;
-  border:1px solid hsla(45,100%,71%,0.12);
-}
-.contact-row .label{font-size:0.68rem;color:var(--dim);text-transform:uppercase;letter-spacing:0.06em}
-.contact-row .value{font-size:0.82rem;color:var(--muted);word-break:break-word}
-.contact-row a.value:hover{color:var(--gold)}
-.socials{display:flex;justify-content:center;gap:16px;margin-top:24px;padding-top:18px;border-top:1px solid var(--border)}
-.socials a{color:var(--dim);font-size:1.1rem;transition:color .2s}
-.socials a:hover{color:var(--gold)}
+.card:hover::before{opacity:1}
 
-/* Main */
-.main{min-width:0;position:relative}
-.article{
-  display:none;
-  padding:30px;
-  min-height:700px;
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(240px,.75fr);gap:36px;align-items:center}
+.pill{
+  display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;font-size:12px;
+  font-family:var(--mono);background:rgba(51,255,51,.08);color:var(--green-2);
+  border:1px solid rgba(51,255,51,.18);
 }
-.article.active{display:block;animation:fadeIn .35s ease}
-@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-
-.article-title{
-  position:relative;
-  font-size:1.6rem;font-weight:600;
-  margin-bottom:30px;padding-bottom:12px;
+.hero-pill{margin-bottom:10px}
+.hero h1{font-size:clamp(30px,4.2vw,50px);line-height:1.08;color:#fff;letter-spacing:-.02em;font-weight:700}
+.hero h1 .grad{
+  background:linear-gradient(120deg,#33ff33,#00c853,#2af598,#00ff88,#33ff33);
+  background-size:300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  animation:gradShift 8s ease-in-out infinite;
+  filter:drop-shadow(0 0 24px rgba(0,255,65,.28));
 }
-.article-title::after{
-  content:"";position:absolute;left:0;bottom:0;
-  width:40px;height:4px;border-radius:4px;background:var(--gold);
-}
-
-.nav{
-  position:absolute;top:0;right:0;
-  background:hsla(240,1%,17%,0.75);
-  backdrop-filter:blur(10px);
-  border:1px solid var(--border);
-  border-top:none;border-right:none;
-  border-radius:0 var(--radius) 0 16px;
-  display:flex;gap:4px;padding:8px 12px;
-  z-index:5;
-}
-.nav button{
-  background:transparent;border:0;color:var(--dim);
-  font-size:0.82rem;font-weight:500;padding:10px 14px;
-  cursor:pointer;border-radius:8px;transition:color .2s,background .2s;
-}
-.nav button:hover,.nav button.active{color:var(--gold)}
-.nav button.active{background:hsla(45,100%,71%,0.08)}
-
-.lead{color:var(--muted);font-size:0.92rem;margin-bottom:14px;max-width:62ch}
-.section-label{
-  color:var(--text);font-size:1.05rem;font-weight:600;
-  margin:36px 0 18px;
-}
-
-/* Service / doing cards */
-.service-grid{
-  display:grid;grid-template-columns:1fr 1fr;gap:18px;
-}
-.service-card{
-  display:flex;gap:14px;align-items:flex-start;
-  background:linear-gradient(135deg,hsla(240,1%,25%,0.5),hsla(0,0%,19%,0.2));
-  border:1px solid var(--border);
-  border-radius:14px;padding:20px;
-}
-.service-icon{
-  width:42px;height:42px;flex-shrink:0;
-  display:grid;place-items:center;border-radius:10px;
-  color:var(--gold);font-size:1.15rem;
-  background:hsla(45,100%,71%,0.1);
-}
-.service-card h3{font-size:0.95rem;font-weight:600;margin-bottom:6px}
-.service-card p{font-size:0.8rem;color:var(--dim);line-height:1.55}
-
-/* Timeline */
-.timeline{position:relative;padding-left:28px}
-.timeline::before{
-  content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1px;background:var(--border);
-}
-.timeline-item{position:relative;margin-bottom:26px}
-.timeline-item:last-child{margin-bottom:0}
-.timeline-item::before{
-  content:"";position:absolute;left:-28px;top:7px;
-  width:11px;height:11px;border-radius:50%;
-  background:var(--surface);border:2px solid var(--gold);
-}
-.timeline-item h3{font-size:0.95rem;font-weight:600;margin-bottom:4px}
-.timeline-item .period{color:var(--vegas-gold,var(--gold-soft));font-size:0.78rem;font-weight:500;margin-bottom:8px}
-.timeline-item p,.timeline-item li{font-size:0.82rem;color:var(--dim);line-height:1.6}
-.timeline-item ul{display:flex;flex-direction:column;gap:6px;padding-left:0}
-.timeline-item li{padding-left:14px;position:relative}
-.timeline-item li::before{content:"•";position:absolute;left:0;color:var(--gold)}
-
-/* Skills */
-.skills-list{display:flex;flex-direction:column;gap:16px}
-.skill-row{display:grid;gap:8px}
-.skill-row .top{display:flex;justify-content:space-between;gap:12px;font-size:0.82rem}
-.skill-row .top span:last-child{color:var(--dim)}
-.bar{height:8px;background:var(--surface-2);border-radius:999px;overflow:hidden;border:1px solid var(--border)}
-.fill{height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--gold-soft),var(--gold));transition:width 1s ease}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.tag{
-  font-size:0.72rem;color:var(--muted);
-  border:1px solid var(--border);border-radius:8px;padding:6px 10px;
-  background:var(--surface-2);
-}
-
-/* Portfolio */
-.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.project-card{
-  background:var(--surface-2);
-  border:1px solid var(--border);
-  border-radius:16px;overflow:hidden;
-  transition:transform .25s,border-color .25s;
-}
-.project-card:hover{transform:translateY(-4px);border-color:hsla(45,100%,71%,0.35)}
-.project-thumb{
-  aspect-ratio:16/10;
-  display:grid;place-items:center;
-  background:linear-gradient(145deg,#2a2a2c,#1a1a1b);
-  color:var(--gold);font-size:1.8rem;
-}
-.project-body{padding:16px}
-.project-body .cat{font-size:0.7rem;color:var(--dim);margin-bottom:6px}
-.project-body h3{font-size:0.95rem;font-weight:600;margin-bottom:8px}
-.project-body p{font-size:0.78rem;color:var(--dim);line-height:1.55}
-
-/* Awards */
-.award-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.award-card{
-  border:1px solid var(--border);border-radius:14px;padding:16px 18px;
-  background:linear-gradient(135deg,hsla(240,1%,25%,0.35),transparent);
-}
-.award-card h3{font-size:0.9rem;margin-bottom:6px}
-.award-card p{font-size:0.78rem;color:var(--dim)}
-
-/* Contact */
-.map-frame{
-  border:1px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:28px;
-  aspect-ratio:21/9;background:var(--surface-2);
-}
-.map-frame iframe{width:100%;height:100%;border:0;filter:grayscale(1) invert(0.92) contrast(0.85)}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.form-grid .full{grid-column:1/-1}
-.field label{display:block;font-size:0.75rem;color:var(--dim);margin-bottom:8px}
-.field input,.field textarea{
-  width:100%;background:transparent;color:var(--text);
-  border:1px solid var(--border);border-radius:12px;padding:14px 16px;
-}
-.field input:focus,.field textarea:focus{border-color:var(--gold);outline:none}
-.field textarea{min-height:140px;resize:vertical}
+@keyframes gradShift{50%{background-position:100% 50%}}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 8px}
+.meta span{padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);color:var(--muted);font-size:12px}
+.hero p{color:var(--muted);margin:12px 0 16px;line-height:1.65;max-width:58ch}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
 .btn{
-  display:inline-flex;align-items:center;gap:10px;
-  background:linear-gradient(135deg,hsla(45,100%,71%,0.12),hsla(35,100%,68%,0.04));
-  border:1px solid hsla(45,100%,71%,0.25);
-  color:var(--gold);padding:12px 20px;border-radius:12px;
-  font-size:0.85rem;font-weight:500;cursor:pointer;margin-top:8px;
-  transition:background .2s,border-color .2s;
+  display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:12px;
+  border:1px solid rgba(0,255,65,.25);background:linear-gradient(135deg,rgba(0,255,65,.12),rgba(0,255,65,.04));
+  color:#fff;font-weight:600;transition:transform .2s,box-shadow .2s;
 }
-.btn:hover{background:hsla(45,100%,71%,0.18);border-color:var(--gold)}
-.btn:disabled{opacity:0.45;cursor:not-allowed}
-.contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
-.form-note{font-size:0.78rem;color:var(--dim);margin-top:12px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,255,65,.22)}
+.btn.primary{background:linear-gradient(135deg,#00ff41,#00c853);color:#0a0a0a;border-color:transparent;box-shadow:0 12px 30px rgba(0,255,65,.3)}
+.hero-visual{position:relative;min-height:320px;display:grid;place-items:center}
+.glass{
+  position:absolute;inset:12%;border-radius:18px;border:1px solid rgba(255,255,255,.08);
+  background:radial-gradient(circle at 20% 20%,rgba(0,255,65,.1),transparent 45%),rgba(12,12,12,.55);
+}
+.portrait{
+  position:relative;z-index:1;width:min(240px,70%);aspect-ratio:1;border-radius:24px;overflow:hidden;
+  border:1px solid rgba(0,255,65,.25);box-shadow:0 20px 60px rgba(0,0,0,.5),0 0 40px rgba(0,255,65,.12);
+}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center top;filter:grayscale(.15) contrast(1.05)}
 
-@media (max-width:1024px){
-  .page{grid-template-columns:1fr;gap:18px}
-  .sidebar{position:static}
-  .nav{
-    position:fixed;left:50%;bottom:12px;transform:translateX(-50%);
-    top:auto;right:auto;width:max-content;max-width:calc(100% - 24px);
-    border-radius:16px;border:1px solid var(--border);
-    box-shadow:var(--shadow);padding:6px;
-  }
-  .article{padding:24px 20px 90px;min-height:auto}
-  .contact-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px}
-  .sidebar-contacts,.socials{display:none}
-  .sidebar.open .sidebar-contacts,.sidebar.open .socials{display:flex}
-  .sidebar.open .contact-toggle .chev{transform:rotate(180deg)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.stat{padding:18px;border-radius:16px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);text-align:center}
+.stat strong{display:block;font-size:1.6rem;color:#fff;margin-bottom:4px}
+.stat span{font-size:.78rem;color:var(--muted)}
+
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.section-head h2{color:#fff;font-size:1.35rem}
+.section-head p{color:var(--muted);font-size:.85rem;font-family:var(--mono)}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.about-grid h3{color:#fff;font-size:1.15rem;margin:0 0 10px;line-height:1.35}
+.about-grid p{color:var(--muted);line-height:1.7;margin-bottom:14px}
+.about-list{display:flex;flex-direction:column;gap:10px}
+.about-list li{padding:12px 14px;border-radius:12px;background:rgba(0,255,65,.05);border:1px solid rgba(0,255,65,.12);color:#cfcfcf;font-size:.9rem}
+
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.hl,.proj,.skill{
+  padding:18px;border-radius:16px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);
+  transition:border-color .2s,transform .2s;
 }
-@media (max-width:768px){
-  .service-grid,.project-grid,.award-grid,.form-grid{grid-template-columns:1fr}
-  .avatar{width:120px;height:120px;border-radius:24px}
-  body{padding:10px}
+.hl:hover,.proj:hover{border-color:rgba(0,255,65,.35);transform:translateY(-2px)}
+.hl h3,.proj h3{color:#fff;font-size:1rem;margin-bottom:8px}
+.hl p,.proj p{color:var(--muted);font-size:.86rem;line-height:1.6;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-family:var(--mono);font-size:11px;padding:5px 8px;border-radius:8px;background:rgba(0,255,65,.08);color:var(--green-2);border:1px solid rgba(0,255,65,.15)}
+.proj .cat{font-family:var(--mono);font-size:11px;color:var(--green-2);margin-bottom:8px}
+.skill h3{color:#fff;font-size:.95rem;margin-bottom:10px}
+.skill p{color:var(--muted);font-size:.82rem;line-height:1.55}
+
+.contact-wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.contact-wrap h2{color:#fff;font-size:1.5rem;margin-bottom:6px}
+.contact-wrap p{color:var(--muted)}
+
+.term-fab{
+  position:fixed;right:18px;bottom:18px;z-index:50;
+  padding:12px 16px;border-radius:14px;border:1px solid rgba(0,255,65,.35);
+  background:rgba(10,10,10,.9);color:#fff;font-weight:600;backdrop-filter:blur(10px);
+  box-shadow:0 12px 40px rgba(0,0,0,.45),0 0 24px rgba(0,255,65,.12);
 }
-@media (prefers-reduced-motion:reduce){
-  .article.active{animation:none}
-  .fill{transition:none}
-  .project-card{transition:none}
+.term-fab:hover{transform:translateY(-2px);box-shadow:0 16px 48px rgba(0,0,0,.5),0 0 32px rgba(0,255,65,.2)}
+
+.term-overlay{
+  position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.72);display:none;place-items:center;padding:16px;
+}
+.term-overlay.open{display:grid}
+.term{
+  width:min(820px,100%);height:min(520px,80vh);background:#0c0c0c;border:1px solid rgba(0,255,65,.25);
+  border-radius:16px;overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:0 30px 100px rgba(0,0,0,.7),0 0 40px rgba(0,255,65,.08);
+}
+.term-bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#151515;border-bottom:1px solid #222}
+.dot{width:10px;height:10px;border-radius:50%}
+.dot.r{background:#ff5555}.dot.y{background:#ff9500}.dot.g{background:#00ca4e}
+.term-title{margin-left:8px;color:#aaa;font-family:var(--mono);font-size:12px}
+.term-body{flex:1;overflow:auto;padding:14px 16px;font-family:var(--mono);font-size:13px;line-height:1.55;color:var(--green-2)}
+.term-line{white-space:pre-wrap;margin-bottom:6px}
+.term-line .muted{color:#777}
+.term-line .cmd{color:#fff}
+.term-input-row{display:flex;gap:8px;align-items:center;padding:10px 14px;border-top:1px solid #222;font-family:var(--mono);font-size:13px;color:var(--green)}
+.term-input-row input{flex:1;background:transparent;border:0;color:#fff;outline:none;font:inherit}
+
+@media(max-width:900px){
+  .hero,.about-grid,.grid-2,.grid-3,.stats{grid-template-columns:1fr}
+  .hero-visual{min-height:240px;order:-1}
+  .portrait{width:180px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  canvas#bg-canvas,.loader{display:none!important}
 }
 </style>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 
-<div class="page">
-  <aside class="panel sidebar" id="sidebar">
-    <div class="avatar">
-      <img src="assets/my-photo.png" alt="Portrait of Vishnu V.S." width="150" height="150">
-    </div>
-    <h1>Vishnu V.S.</h1>
-    <span class="badge">Administrative Data Officer</span>
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="atom" aria-label="Loading">
+    <div class="nucleus"></div>
+    <div class="orbit orbit-1"><div class="electron"></div></div>
+    <div class="orbit orbit-2"><div class="electron"></div></div>
+    <div class="orbit orbit-3"><div class="electron"></div></div>
+  </div>
+</div>
 
-    <button class="contact-toggle" id="contactToggle" type="button" aria-expanded="false">
-      Show Contacts <i class="fas fa-chevron-down chev" aria-hidden="true"></i>
-    </button>
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
 
-    <div class="sidebar-contacts" id="sidebarContacts">
-      <div class="contact-row">
-        <div class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
-        <div>
-          <div class="label">Email</div>
-          <a class="value" href="mailto:vinodsvishnu37@gmail.com">vinodsvishnu37@gmail.com</a>
-        </div>
+<button class="term-fab" id="openTerm" type="button">⌨️ Open Terminal</button>
+
+<main class="shell" id="main">
+  <div class="topbar">
+    <div class="status">🟢 Administrative Data Officer · SCTIMST</div>
+    <button class="calm-btn" id="calmBtn" type="button" aria-pressed="false" aria-label="Toggle calm mode">◯</button>
+  </div>
+
+  <section class="card hero" id="top">
+    <div>
+      <span class="pill hero-pill">Statistician · Data Officer</span>
+      <h1><span class="grad">Vishnu V.S.</span><br>turns health data into decisions.</h1>
+      <div class="meta">
+        <span>HTA projects at SCTIMST</span>
+        <span>Survival · ML · Clinical analytics</span>
       </div>
-      <div class="contact-row">
-        <div class="contact-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
-        <div>
-          <div class="label">Phone</div>
-          <a class="value" href="tel:+919446338988">+91 94463 38988</a>
-        </div>
+      <p>Statistics graduate supporting Health Technology Assessment with structured data workflows, statistical modeling, and clear reporting for evidence-based healthcare decisions.</p>
+      <div class="pills">
+        <span class="pill">Python · R · SQL</span>
+        <span class="pill">Survival Analysis</span>
+        <span class="pill">Power BI · Tableau</span>
+        <span class="pill">HTA · Clinical Data</span>
       </div>
-      <div class="contact-row">
-        <div class="contact-icon"><i class="fas fa-location-dot" aria-hidden="true"></i></div>
-        <div>
-          <div class="label">Location</div>
-          <div class="value">Kollam, Kerala, India</div>
-        </div>
-      </div>
-      <div class="contact-row">
-        <div class="contact-icon"><i class="fas fa-briefcase" aria-hidden="true"></i></div>
-        <div>
-          <div class="label">Status</div>
-          <div class="value">SCTIMST · HTA projects</div>
-        </div>
+      <div class="actions">
+        <a class="btn primary" href="assets/Vishnu_VS_CV.pdf" download>Download Resume</a>
+        <button class="btn" type="button" id="openTerm2">Open Terminal</button>
+        <a class="btn" href="mailto:vinodsvishnu37@gmail.com">Let's Connect</a>
       </div>
     </div>
-
-    <div class="socials">
-      <a href="https://linkedin.com/in/vishnu-v-s-61616" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-      <a href="https://github.com/Vishnuvinodsheeja" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-      <a href="https://wa.me/919446338988" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-      <a href="assets/Vishnu_VS_CV.pdf" download aria-label="Download CV"><i class="fas fa-download"></i></a>
+    <div class="hero-visual">
+      <div class="glass" aria-hidden="true"></div>
+      <div class="portrait"><img src="assets/my-photo.png" alt="Portrait of Vishnu V.S." width="240" height="240"></div>
     </div>
-  </aside>
+  </section>
 
-  <div class="main" id="main">
-    <nav class="nav" role="tablist" aria-label="Primary">
-      <button type="button" role="tab" aria-selected="true" class="active" data-tab="about">About</button>
-      <button type="button" role="tab" aria-selected="false" data-tab="resume">Resume</button>
-      <button type="button" role="tab" aria-selected="false" data-tab="portfolio">Portfolio</button>
-      <button type="button" role="tab" aria-selected="false" data-tab="contact">Contact</button>
-    </nav>
+  <section class="stats" aria-label="Quick stats">
+    <div class="stat"><strong>8.28</strong><span>M.Sc. CGPA</span></div>
+    <div class="stat"><strong>7.29</strong><span>B.Sc. CGPA</span></div>
+    <div class="stat"><strong>3</strong><span>featured projects</span></div>
+    <div class="stat"><strong>2</strong><span>roles in data &amp; ops</span></div>
+  </section>
 
-    <article class="panel article active" id="about" role="tabpanel">
-      <h2 class="article-title">About me</h2>
-      <p class="lead">Statistics graduate (M.Sc. Applied Statistics and Data Analytics) currently working as an <strong>Administrative Data Officer</strong> at the Sree Chitra Tirunal Institute for Medical Sciences and Technology (SCTIMST) on Health Technology Assessment (HTA) projects.</p>
-      <p class="lead">Strong foundation in machine learning, statistical modeling, and exploratory data analysis, with hands-on experience in Python, R, and SQL. Focused on supporting evidence-based healthcare decisions through rigorous data work in clinical and public-health settings.</p>
-
-      <h3 class="section-label">What I'm doing</h3>
-      <div class="service-grid">
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-hospital" aria-hidden="true"></i></div>
-          <div>
-            <h3>Health Technology Assessment</h3>
-            <p>Supporting HTA projects at SCTIMST with structured data handling for healthcare technology evaluation.</p>
-          </div>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
-          <div>
-            <h3>Statistical Modeling</h3>
-            <p>Hypothesis testing, Bayesian statistics, and survival analysis for decision support.</p>
-          </div>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-brain" aria-hidden="true"></i></div>
-          <div>
-            <h3>Machine Learning</h3>
-            <p>LSTM, Random Forest, KNN, SVM, and logistic regression for predictive analytics.</p>
-          </div>
-        </div>
-        <div class="service-card">
-          <div class="service-icon"><i class="fas fa-chart-pie" aria-hidden="true"></i></div>
-          <div>
-            <h3>Data Visualization</h3>
-            <p>Dashboards and exploratory visuals in Tableau, Power BI, Looker, and Python.</p>
-          </div>
-        </div>
+  <section class="card" id="about">
+    <div class="section-head">
+      <h2>About Me</h2>
+      <p>Engineering &amp; evidence</p>
+    </div>
+    <div class="about-grid">
+      <div>
+        <h3>Statistician from Kerala, working at the seam of data and healthcare decisions.</h3>
+        <p>I'm currently an <strong style="color:#fff">Administrative Data Officer</strong> at the Sree Chitra Tirunal Institute for Medical Sciences and Technology (SCTIMST), supporting Health Technology Assessment projects with careful data handling and analysis.</p>
+        <p>I hold an M.Sc. in Applied Statistics and Data Analytics (CGPA 8.28) and a B.Sc. in Statistics (CGPA 7.29). I like methods that stay honest under scrutiny — survival models, Bayesian thinking, and machine learning that you can explain.</p>
       </div>
+      <ul class="about-list">
+        <li>Health Technology Assessment data workflows at SCTIMST</li>
+        <li>Predictive modeling with LSTM, Random Forest, KNN, and SVM</li>
+        <li>Survey and clinical analytics in R, Python, and SPSS</li>
+        <li>MIS dashboards and operational reporting (Power BI, Tableau)</li>
+      </ul>
+    </div>
+  </section>
 
-      <h3 class="section-label">Recognition</h3>
-      <div class="award-grid">
-        <div class="award-card">
-          <h3>Central Sector Scholarship</h3>
-          <p>Government of India — merit-based national scholarship.</p>
-        </div>
-        <div class="award-card">
-          <h3>Rajyapuraskar Scout Awardee</h3>
-          <p>State-level recognition for leadership and community service.</p>
-        </div>
-        <div class="award-card">
-          <h3>Epidemiology Workshop</h3>
-          <p>National workshop on fundamentals of epidemiological studies, University of Kerala.</p>
-        </div>
-        <div class="award-card">
-          <h3>SPSS Workshop</h3>
-          <p>Statistical analysis using SPSS — University of Kerala and IBM India Software Labs.</p>
-        </div>
+  <section class="card" id="highlights">
+    <div class="section-head">
+      <h2>Highlights</h2>
+      <p>Impact &amp; recent work</p>
+    </div>
+    <div class="grid-2">
+      <article class="hl">
+        <h3>HTA Data Officer @ SCTIMST</h3>
+        <p>Supporting Health Technology Assessment projects with structured administrative and research data workflows, quality checks, and reporting for multidisciplinary teams.</p>
+        <div class="tags"><span>HTA</span><span>Clinical Data</span><span>Reporting</span></div>
+      </article>
+      <article class="hl">
+        <h3>Cash Management @ Asirvad</h3>
+        <p>As Assistant Manager, built MIS dashboards, regional SOPs, and liquidity tracking for high-volume microfinance operations (Jan–May 2025).</p>
+        <div class="tags"><span>MIS</span><span>SOPs</span><span>SQL</span></div>
+      </article>
+      <article class="hl">
+        <h3>Survival &amp; Time-to-Event</h3>
+        <p>Modeled survival curves and prognostic indicators using statistical frameworks for time-to-event outcomes.</p>
+        <div class="tags"><span>R</span><span>Survival</span><span>Statistics</span></div>
+      </article>
+      <article class="hl">
+        <h3>Equity Forecasting</h3>
+        <p>Compared LSTM, Random Forest, and KNN models to forecast Kotak Mahindra Bank stock prices from historical series.</p>
+        <div class="tags"><span>Python</span><span>LSTM</span><span>ML</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="card" id="projects">
+    <div class="section-head">
+      <h2>Projects &amp; Analysis</h2>
+      <p>Selected work</p>
+    </div>
+    <div class="grid-3">
+      <article class="proj">
+        <div class="cat">Survival Analysis</div>
+        <h3>Time-to-Event Modeling</h3>
+        <p>Comprehensive survival analysis to evaluate curves and isolate prognostic indicators from time-to-event data.</p>
+        <div class="tags"><span>R</span><span>Survival</span></div>
+      </article>
+      <article class="proj">
+        <div class="cat">Machine Learning</div>
+        <h3>Financial Time-Series Forecasting</h3>
+        <p>LSTM, Random Forest, and KNN pipelines for Kotak Mahindra Bank price prediction.</p>
+        <div class="tags"><span>Python</span><span>LSTM</span><span>KNN</span></div>
+      </article>
+      <article class="proj">
+        <div class="cat">Survey Analytics</div>
+        <h3>Lifestyle Disease Analysis</h3>
+        <p>SPSS-based study of trends, correlations, and risk factors in lifestyle-disease survey data.</p>
+        <div class="tags"><span>SPSS</span><span>EDA</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="card" id="skills">
+    <div class="section-head">
+      <h2>Capabilities</h2>
+      <p>Stats · ML · Tools</p>
+    </div>
+    <div class="grid-3">
+      <div class="skill">
+        <h3>Languages</h3>
+        <p>Python, R, SQL — modeling, wrangling, and reproducible analysis.</p>
       </div>
-    </article>
-
-    <article class="panel article" id="resume" role="tabpanel" hidden>
-      <h2 class="article-title">Resume</h2>
-
-      <h3 class="section-label"><i class="fas fa-book-open" style="color:var(--gold);margin-right:8px" aria-hidden="true"></i>Education</h3>
-      <ol class="timeline">
-        <li class="timeline-item">
-          <h3>M.Sc. Applied Statistics and Data Analytics</h3>
-          <div class="period">2022 — 2024 · CGPA 8.28 / 10</div>
-          <p>University of Kerala, Karyavattom Campus</p>
-        </li>
-        <li class="timeline-item">
-          <h3>B.Sc. Statistics</h3>
-          <div class="period">2019 — 2022 · CGPA 7.29 / 10</div>
-          <p>Govt. College Karyavattom, University of Kerala</p>
-        </li>
-      </ol>
-
-      <h3 class="section-label"><i class="fas fa-briefcase" style="color:var(--gold);margin-right:8px" aria-hidden="true"></i>Experience</h3>
-      <ol class="timeline">
-        <li class="timeline-item">
-          <h3>Administrative Data Officer</h3>
-          <div class="period">Present · Sree Chitra Tirunal Institute for Medical Sciences and Technology (SCTIMST)</div>
-          <ul>
-            <li>Supporting Health Technology Assessment (HTA) projects with structured administrative and research data workflows.</li>
-            <li>Working with clinical and project data to enable evidence-based evaluation of health technologies.</li>
-            <li>Collaborating with multidisciplinary research teams on data organization, quality, and reporting for HTA studies.</li>
-          </ul>
-        </li>
-        <li class="timeline-item">
-          <h3>Assistant Manager – Cash Management, Zonal Operations &amp; Strategic Analysis</h3>
-          <div class="period">Jan 2025 — May 2025 · Asirvad Microfinance Pvt. Ltd., Thrissur</div>
-          <ul>
-            <li>Managed regional financial performance tracking and liquidity for high-volume transactions, supporting month-on-month stability.</li>
-            <li>Established SOPs for regional reporting with a focus on data integrity and cross-departmental alignment.</li>
-            <li>Designed and deployed MIS dashboards to visualize regional metrics for performance reviews.</li>
-            <li>Coordinated inter-departmental teams to resolve operational discrepancies and improve client satisfaction.</li>
-          </ul>
-        </li>
-      </ol>
-
-      <h3 class="section-label"><i class="fas fa-code" style="color:var(--gold);margin-right:8px" aria-hidden="true"></i>Skills</h3>
-      <div class="skills-list">
-        <div class="skill-row">
-          <div class="top"><span>Languages</span><span>Python · R · SQL</span></div>
-          <div class="bar"><div class="fill" data-w="92"></div></div>
-        </div>
-        <div class="skill-row">
-          <div class="top"><span>Statistical Methods</span><span>Inference · Bayesian · Survival</span></div>
-          <div class="bar"><div class="fill" data-w="90"></div></div>
-        </div>
-        <div class="skill-row">
-          <div class="top"><span>Machine Learning</span><span>LSTM · RF · KNN · SVM · NLP</span></div>
-          <div class="bar"><div class="fill" data-w="86"></div></div>
-        </div>
-        <div class="skill-row">
-          <div class="top"><span>Visualization &amp; Tools</span><span>Tableau · Power BI · Looker · SPSS</span></div>
-          <div class="bar"><div class="fill" data-w="84"></div></div>
-        </div>
+      <div class="skill">
+        <h3>Statistical Methods</h3>
+        <p>Hypothesis testing, Bayesian statistics, survival analysis, EDA.</p>
       </div>
-      <div class="tags" style="margin-top:18px">
-        <span class="tag">Health Technology Assessment</span>
-        <span class="tag">Hypothesis Testing</span>
-        <span class="tag">Bayesian Statistics</span>
-        <span class="tag">Survival Analysis</span>
-        <span class="tag">CNN / RNN</span>
-        <span class="tag">Matplotlib</span>
-        <span class="tag">Seaborn</span>
-        <span class="tag">Excel</span>
-        <span class="tag">MIS Dashboards</span>
+      <div class="skill">
+        <h3>Machine Learning</h3>
+        <p>LSTM, Random Forest, KNN, SVM, logistic regression, NLP, CNN/RNN.</p>
       </div>
-
-      <div class="contact-actions" style="margin-top:28px">
-        <a class="btn" href="assets/Vishnu_VS_CV.pdf" download><i class="fas fa-download" aria-hidden="true"></i> Download CV</a>
+      <div class="skill">
+        <h3>Visualization</h3>
+        <p>Tableau, Power BI, Looker, Matplotlib, Seaborn.</p>
       </div>
-    </article>
-
-    <article class="panel article" id="portfolio" role="tabpanel" hidden>
-      <h2 class="article-title">Portfolio</h2>
-      <div class="project-grid">
-        <article class="project-card">
-          <div class="project-thumb"><i class="fas fa-heart-pulse" aria-hidden="true"></i></div>
-          <div class="project-body">
-            <div class="cat">Survival Analysis</div>
-            <h3>Time-to-Event Modeling</h3>
-            <p>Survival analysis to model time-to-event outcomes, evaluate survival curves, and isolate prognostic indicators.</p>
-          </div>
-        </article>
-        <article class="project-card">
-          <div class="project-thumb"><i class="fas fa-arrow-trend-up" aria-hidden="true"></i></div>
-          <div class="project-body">
-            <div class="cat">Machine Learning</div>
-            <h3>Financial Forecasting</h3>
-            <p>LSTM, Random Forest, and KNN models to forecast Kotak Mahindra Bank stock prices from historical series.</p>
-          </div>
-        </article>
-        <article class="project-card">
-          <div class="project-thumb"><i class="fas fa-notes-medical" aria-hidden="true"></i></div>
-          <div class="project-body">
-            <div class="cat">Survey Analytics</div>
-            <h3>Lifestyle Disease Analysis</h3>
-            <p>SPSS-based analysis of lifestyle-disease survey data to surface trends, correlations, and risk factors.</p>
-          </div>
-        </article>
+      <div class="skill">
+        <h3>Healthcare context</h3>
+        <p>HTA project support, epidemiology workshop training, clinical-adjacent data work.</p>
       </div>
-    </article>
-
-    <article class="panel article" id="contact" role="tabpanel" hidden>
-      <h2 class="article-title">Contact</h2>
-      <div class="map-frame">
-        <iframe title="Map of Kollam, Kerala" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          src="https://maps.google.com/maps?q=Kollam%2C%20Kerala&t=&z=11&ie=UTF8&iwloc=&output=embed"></iframe>
+      <div class="skill">
+        <h3>Operations</h3>
+        <p>MIS dashboards, SOPs, stakeholder coordination, Excel / SPSS reporting.</p>
       </div>
+    </div>
+  </section>
 
-      <h3 class="section-label">Contact Form</h3>
-      <form id="contactForm" action="mailto:vinodsvishnu37@gmail.com" method="get" enctype="text/plain">
-        <div class="form-grid">
-          <div class="field">
-            <label for="name">Full name</label>
-            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Your name">
-          </div>
-          <div class="field">
-            <label for="email">Email address</label>
-            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
-          </div>
-          <div class="field full">
-            <label for="message">Your message</label>
-            <textarea id="message" name="body" required placeholder="How can I help?"></textarea>
-          </div>
-        </div>
-        <div class="contact-actions">
-          <button class="btn" type="submit"><i class="fas fa-paper-plane" aria-hidden="true"></i> Send Message</button>
-          <a class="btn" href="mailto:vinodsvishnu37@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> Email directly</a>
-        </div>
-        <p class="form-note">Opens your email client with the message ready to send.</p>
-      </form>
-    </article>
+  <section class="card" id="experience">
+    <div class="section-head">
+      <h2>Experience &amp; Education</h2>
+      <p>Path so far</p>
+    </div>
+    <div class="grid-2">
+      <article class="hl">
+        <h3>Administrative Data Officer</h3>
+        <p style="color:var(--green-2);font-family:var(--mono);font-size:12px;margin-bottom:8px">Present · SCTIMST</p>
+        <p>Health Technology Assessment projects — data organization, quality, and reporting with research teams.</p>
+      </article>
+      <article class="hl">
+        <h3>AM – Cash Management</h3>
+        <p style="color:var(--green-2);font-family:var(--mono);font-size:12px;margin-bottom:8px">Jan 2025 — May 2025 · Asirvad Microfinance</p>
+        <p>Regional performance tracking, SOPs, MIS dashboards, and cross-team coordination.</p>
+      </article>
+      <article class="hl">
+        <h3>M.Sc. Applied Statistics &amp; Data Analytics</h3>
+        <p style="color:var(--green-2);font-family:var(--mono);font-size:12px;margin-bottom:8px">2022 — 2024 · University of Kerala · CGPA 8.28</p>
+        <p>Karyavattom Campus — statistical inference, analytics, and applied modeling.</p>
+      </article>
+      <article class="hl">
+        <h3>B.Sc. Statistics</h3>
+        <p style="color:var(--green-2);font-family:var(--mono);font-size:12px;margin-bottom:8px">2019 — 2022 · Govt. College Karyavattom · CGPA 7.29</p>
+        <p>University of Kerala — core statistical theory and methods.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="card" id="contact">
+    <div class="contact-wrap">
+      <div>
+        <h2>Work with me</h2>
+        <p>Open to collaborations in HTA, biostatistics, and applied data science.</p>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="mailto:vinodsvishnu37@gmail.com?subject=Project%20inquiry">Email Vishnu</a>
+        <a class="btn" href="https://linkedin.com/in/vishnu-v-s-61616" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn" href="https://github.com/Vishnuvinodsheeja" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn" href="assets/Vishnu_VS_CV.pdf" download>CV</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="term-overlay" id="termOverlay" role="dialog" aria-modal="true" aria-label="Terminal">
+  <div class="term">
+    <div class="term-bar">
+      <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+      <span class="term-title">vishnu@portfolio:~</span>
+    </div>
+    <div class="term-body" id="termOut"></div>
+    <div class="term-input-row">
+      <span>visitor@portfolio:~$</span>
+      <input id="termIn" type="text" autocomplete="off" spellcheck="false" aria-label="Terminal command">
+    </div>
   </div>
 </div>
 
 <script>
 (function(){
-  const tabs=[...document.querySelectorAll('.nav [data-tab]')];
-  const panels=[...document.querySelectorAll('.article')];
-  const sidebar=document.getElementById('sidebar');
-  const toggle=document.getElementById('contactToggle');
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const loader=document.getElementById('loader');
+  window.addEventListener('load',()=>setTimeout(()=>loader.classList.add('done'), reduce?0:900));
 
-  function showTab(id){
-    tabs.forEach(btn=>{
-      const on=btn.dataset.tab===id;
-      btn.classList.toggle('active',on);
-      btn.setAttribute('aria-selected',on?'true':'false');
-    });
-    panels.forEach(panel=>{
-      const on=panel.id===id;
-      panel.classList.toggle('active',on);
-      panel.hidden=!on;
-    });
-    if(id==='resume'){
-      requestAnimationFrame(()=>{
-        document.querySelectorAll('.fill').forEach(el=>{
-          el.style.width=el.dataset.w+'%';
-        });
-      });
-    }
-    history.replaceState(null,'','#'+id);
-  }
-
-  tabs.forEach(btn=>btn.addEventListener('click',()=>showTab(btn.dataset.tab)));
-
-  const hash=(location.hash||'#about').slice(1);
-  showTab(['about','resume','portfolio','contact'].includes(hash)?hash:'about');
-
-  toggle.addEventListener('click',()=>{
-    const open=sidebar.classList.toggle('open');
-    toggle.setAttribute('aria-expanded',open?'true':'false');
-    toggle.innerHTML=open
-      ? 'Hide Contacts <i class="fas fa-chevron-down chev" aria-hidden="true"></i>'
-      : 'Show Contacts <i class="fas fa-chevron-down chev" aria-hidden="true"></i>';
+  // Calm mode
+  const calmBtn=document.getElementById('calmBtn');
+  calmBtn.addEventListener('click',()=>{
+    const on=document.body.classList.toggle('calm');
+    calmBtn.setAttribute('aria-pressed',on?'true':'false');
   });
 
-  document.getElementById('contactForm').addEventListener('submit',e=>{
-    e.preventDefault();
-    const name=document.getElementById('name').value.trim();
-    const email=document.getElementById('email').value.trim();
-    const message=document.getElementById('message').value.trim();
-    const subject=encodeURIComponent('Portfolio inquiry from '+name);
-    const body=encodeURIComponent(message+'\n\n— '+name+' ('+email+')');
-    window.location.href='mailto:vinodsvishnu37@gmail.com?subject='+subject+'&body='+body;
+  // Matrix / particle canvas
+  const cv=document.getElementById('bg-canvas');
+  const ctx=cv.getContext('2d');
+  let w,h,cols,drops;
+  function resize(){
+    w=cv.width=window.innerWidth;
+    h=cv.height=window.innerHeight;
+    cols=Math.floor(w/18);
+    drops=Array.from({length:cols},()=>Math.random()*-40);
+  }
+  function frame(){
+    if(document.body.classList.contains('calm')||document.hidden||reduce){requestAnimationFrame(frame);return;}
+    ctx.fillStyle='rgba(10,10,10,0.08)';
+    ctx.fillRect(0,0,w,h);
+    ctx.fillStyle='rgba(0,255,65,0.55)';
+    ctx.font='13px JetBrains Mono, monospace';
+    for(let i=0;i<drops.length;i++){
+      const ch='01παβμλΣθ'[Math.floor(Math.random()*10)];
+      ctx.fillText(ch,i*18,drops[i]*18);
+      if(drops[i]*18>h && Math.random()>0.975) drops[i]=0;
+      drops[i]++;
+    }
+    // soft nodes
+    ctx.strokeStyle='rgba(0,255,65,0.06)';
+    ctx.beginPath();
+    for(let i=0;i<6;i++){
+      const x=(Math.sin(Date.now()/4000+i)*0.35+0.5)*w;
+      const y=(Math.cos(Date.now()/5000+i*1.3)*0.35+0.5)*h;
+      ctx.moveTo(x,y);
+      ctx.arc(x,y,2,0,Math.PI*2);
+    }
+    ctx.stroke();
+    requestAnimationFrame(frame);
+  }
+  if(!reduce){resize();window.addEventListener('resize',resize);requestAnimationFrame(frame);}
+  else cv.style.display='none';
+
+  // Terminal
+  const overlay=document.getElementById('termOverlay');
+  const out=document.getElementById('termOut');
+  const inp=document.getElementById('termIn');
+  const helpText=`Available commands:
+  help        show this list
+  about       short bio
+  experience  roles
+  projects    selected work
+  skills      toolkit
+  contact     email / links
+  resume      open CV
+  clear       clear screen
+  exit        close terminal`;
+
+  const replies={
+    help:helpText,
+    about:`Vishnu V.S. — Administrative Data Officer at SCTIMST
+Supporting Health Technology Assessment (HTA) projects.
+M.Sc. Applied Statistics & Data Analytics (CGPA 8.28).
+Based in Kerala, India.`,
+    experience:`Present  Administrative Data Officer — SCTIMST (HTA)
+2025     AM Cash Management — Asirvad Microfinance
+2022-24  M.Sc. Applied Statistics & Data Analytics
+2019-22  B.Sc. Statistics`,
+    projects:`1. Time-to-Event / Survival Modeling (R)
+2. Financial Time-Series Forecasting (Python · LSTM · RF · KNN)
+3. Lifestyle Disease Analysis (SPSS)`,
+    skills:`Python · R · SQL
+Hypothesis testing · Bayesian · Survival
+LSTM · RF · KNN · SVM · NLP
+Tableau · Power BI · Looker · SPSS · Excel`,
+    contact:`Email     vinodsvishnu37@gmail.com
+LinkedIn  linkedin.com/in/vishnu-v-s-61616
+GitHub    github.com/Vishnuvinodsheeja
+WhatsApp  +91 94463 38988`,
+  };
+
+  function print(html){
+    const d=document.createElement('div');
+    d.className='term-line';
+    d.innerHTML=html;
+    out.appendChild(d);
+    out.scrollTop=out.scrollHeight;
+  }
+  function openTerm(){
+    overlay.classList.add('open');
+    if(!out.childElementCount){
+      print(`<span class="muted">Establishing connection…</span>`);
+      print(`Type <span class="cmd">help</span> · Press ESC to exit`);
+    }
+    setTimeout(()=>inp.focus(),50);
+  }
+  function closeTerm(){overlay.classList.remove('open');}
+  document.getElementById('openTerm').addEventListener('click',openTerm);
+  document.getElementById('openTerm2').addEventListener('click',openTerm);
+  overlay.addEventListener('click',e=>{if(e.target===overlay)closeTerm();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeTerm();});
+
+  inp.addEventListener('keydown',e=>{
+    if(e.key!=='Enter')return;
+    const cmd=inp.value.trim().toLowerCase();
+    print(`<span class="muted">visitor@portfolio:~$</span> <span class="cmd">${inp.value.replace(/[<>&]/g,s=>({ '<':'&lt;','>':'&gt;','&':'&amp;' }[s]))}</span>`);
+    inp.value='';
+    if(!cmd)return;
+    if(cmd==='clear'){out.innerHTML='';return;}
+    if(cmd==='exit'||cmd==='quit'){closeTerm();return;}
+    if(cmd==='resume'||cmd==='cv'){
+      print('Opening resume…');
+      window.open('assets/Vishnu_VS_CV.pdf','_blank');
+      return;
+    }
+    if(replies[cmd]){print(replies[cmd].replace(/\n/g,'\n'));return;}
+    print(`Command not found: ${cmd}. Try <span class="cmd">help</span>.`);
   });
 })();
 </script>
